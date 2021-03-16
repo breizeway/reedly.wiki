@@ -1,0 +1,35 @@
+## Authentication
+- Users can sign up, log in, and log out.
+- Users can use a demo log in to try the site.
+- Users can't use certain features without logging in
+- Logged in users are directed to their feed.
+- Logged out users are directed to...
+
+## Feeds
+*Feeds are gruops of sources*
+- All *Feeds* functionality is limited to logged in users. Logged in users may:
+  - add new feeds
+  - view their list of feeds
+  - add/remove sources from feeds
+  - delete feeds
+
+## Sources
+*Sources are groups of articles from a single website or aggregation*
+- All *Sources* functionality is limited to logged in users. Logged in users may:
+  - follow sources and add them to their feed(s)
+  - view their list of sources
+  - unfollow sources
+
+## Articles
+*Articles are stories or other text from a single source*
+- All *Articles* functionality is limited to logged in users. Logged in users may:
+  - view articles
+  - change view options
+  - like articles
+  - delete articles
+
+## Reads
+*"Reads" includes the ability to mark articles as read and viwing recently read articles*
+- All *Reads* functionality is limited to logged in users. Logged in users may:
+  - mark articles as read or unriead
+  - view recently read articles in thier own view
