@@ -3,7 +3,7 @@
 - Users can use a demo log in to try the site.
 - Users can't use certain features without logging in
 - Logged in users are directed to their feed.
-- Logged out users are directed to...
+- Logged out users are directed to the login page
 
 ## Feeds
 *Feeds are gruops of sources*
