@@ -11,7 +11,6 @@
   - add new feeds
   - view their list of feeds
   - view list of sources within each feed
-  - add/remove sources from feeds
   - delete feeds
 
 ## Sources
