@@ -27,7 +27,7 @@
   - change view options
 
 ## Reads
-*"Reads" includes the ability to mark articles as read and viwing recently read articles*
+*"Reads" includes the ability to mark articles as read and viewing recently read articles*
 - All *Reads* functionality is limited to logged in users. Logged in users may:
   - mark articles as read or unread
   - view recently read articles in thier own view
