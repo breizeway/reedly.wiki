@@ -44,7 +44,7 @@
 ---
 ```
 All user stories after this point assume that the user is logged in
-Not a lot of functionality offered to logged out users
+Not a lot of fuctionality offered to logged out users
 ```
 ---
 
@@ -53,16 +53,32 @@ Not a lot of functionality offered to logged out users
 ### Create Feeds
 
 - As a user, I want to be able to create new feeds.
-    - When I'm on the home page:
-        - So that I can tailor my news to what I like
+    - Given that I'm on the home page:
+        - Then can tailor my news to what I like
 
 
 ### Viewing Feeds
  - As a user, I want to be able to view my list of feeds.
     - When I'm on the homepage page:
-        - Then I want to be able to view my sources under that feed
+        - Then I want to be able to view my sources under one of my feeds
 
-### Reads
+ - As a user, I want to be able to view articles from a feed
+    - When I'm on the `/feeds/:id` page:
+        - I can view the ten most recently posted FauxTweets.
+            - So that I can read and interact with the thoughts and memes of my friends.
+
+ - As a user, I want to be able to view news from a specific source, so that I can further narrow my reading preferences
+    - When I'm on the homepage and I click on the feeds dropdown
+        - Then I want to view my sources from that feed
+
+
+### Updated or removing feeds
+ - As a user, I want to be able to update or delete my feeds, so that I can change the news I view
+    - Given that I'm on the homepage, when I control click on a feed, then I want to be able to edit and remove my feeds
+
+
+
+## Reads
 
 - As a user, I want to be able to mark and view articles as read.
     - When I'm on the `/read`:
