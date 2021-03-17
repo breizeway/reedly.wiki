@@ -61,3 +61,10 @@ Not a lot of functionality offered to logged out users
  - As a user, I want to be able to view my list of feeds.
     - When I'm on the homepage page:
         - Then I want to be able to view my sources under that feed
+
+### Reads
+
+- As a user, I want to be able to mark and view articles as read.
+    - When I'm on the `/read`:
+        - I want to select Read articles
+            - So I can review past articles or change Read to Unread in the case of an error on my part marking as read
