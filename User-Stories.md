@@ -30,9 +30,8 @@ As a logged in user, I want to log out via an easy-to-find log out button on the
     - So that I can easily log out to keep my information secure.
 
 ---
-```
-All user stories after this point assume that the user is logged in. No fuctionality id offered to logged out users.
-```
+- All user stories after this point assume that the user is logged in.
+- No fuctionality id offered to logged out users.
 ---
 
 ## Feeds
