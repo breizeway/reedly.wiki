@@ -1,8 +1,8 @@
 ## Authentication
-- Users can sign up, log in, and log out.
-- Users can use a demo log in to try the site.
+- Users can sign up, log in, and log out
+- Users can use a demo log in to try the site
 - Users can't use certain features without logging in
-- Logged in users are directed to their feed.
+- Logged in users are directed to their feed
 - Logged out users are directed to the login page
 
 ## Feeds
@@ -25,11 +25,9 @@
 - All *Articles* functionality is limited to logged in users. Logged in users may:
   - view articles
   - change view options
-  - like articles
-  - delete articles
 
 ## Reads
 *"Reads" includes the ability to mark articles as read and viwing recently read articles*
 - All *Reads* functionality is limited to logged in users. Logged in users may:
-  - mark articles as read or unriead
+  - mark articles as read or unread
   - view recently read articles in thier own view
