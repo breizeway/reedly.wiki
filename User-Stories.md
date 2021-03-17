@@ -32,6 +32,7 @@ As a logged in user, I want to log out via an easy-to-find log out button on the
 ---
 
 `All user stories after this point assume that the user is logged in.`
+
 `No fuctionality id offered to logged out users.`
 
 ---
