@@ -1,3 +1,23 @@
+**Table of Contents**
+- [Sign Up](#sign-up)
+- [Log in](#log-in)
+- [Demo User](#demo-user)
+- [Log Out](#log-out)
+- [Feeds](#feeds)
+  - [Create Feeds](#create-feeds)
+  - [View Feeds](#view-feeds)
+  - [Updated or Removing feeds](#updated-or-removing-feeds)
+- [Sources](#sources)
+  - [Add/Follow Sources](#addfollow-sources)
+  - [Viewing Sources](#viewing-sources)
+  - [Unfollow Sources](#unfollow-sources)
+- [Articles](#articles)
+  - [View Artices](#view-artices)
+  - [Change Viewing/Reading Options](#change-viewingreading-options)
+- [Reads](#reads)
+  - [Mark articles as "read"](#mark-articles-as-read)
+  - [View read articles](#view-read-articles)
+
 ## Sign Up
 As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
 - When I'm on the `/signup `page:
