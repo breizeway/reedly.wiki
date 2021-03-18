@@ -1,3 +1,4 @@
+**Table of Contents**
 - [Visual Database Scheme](#visual-database-scheme)
 - [Tables](#tables)
   - [`users`](#users)
