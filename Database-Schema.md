@@ -1,5 +1,5 @@
 **Table of Contents**
-- [Visual Database Scheme](#visual-database-scheme)
+- [Visual Database Schema](#visual-database-schema)
 - [Tables](#tables)
   - [`users`](#users)
   - [`feeds`](#feeds)
@@ -7,7 +7,7 @@
   - [`sources`](#sources)
   - [`read_articles`](#read_articles)
 
-## Visual Database Scheme
+## Visual Database Schema
 [DrawSQL](https://drawsql.app/a-a-7/diagrams/readly)
 
 ## Tables
