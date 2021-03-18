@@ -19,8 +19,8 @@
 | last_name | varchar(50) | not null |
 | email | varchar(100) | not null, unique |
 | username | varcher(50) | not null, unique |
-| hashed_password(500) | varchar | not null |
-| profile_picture(500) | varchar |  |
+| hashed_password | varchar(500) | not null |
+| profile_picture | varchar(500) |  |
 <br/>
 
 ### `feeds`
