@@ -44,7 +44,6 @@
 | :- | :- | :- |
 | id | integer | not null, primary key |
 | source_url | varchar(500) | not null |
-| user_id | integer | not null, foreign key (references `users`) |
 | alt_name | varchar(100) | not null |
 <br/>
 
