@@ -15,7 +15,7 @@
 | column name | data type | details |
 | :- | :- | :- |
 | id | integer | not null, primary key |
-| fist_name | varchar(50) | not null |
+| first_name | varchar(50) | not null |
 | last_name | varchar(50) | not null |
 | email | varchar(100) | not null, unique |
 | username | varcher(50) | not null, unique |
