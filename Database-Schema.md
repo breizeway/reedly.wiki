@@ -52,4 +52,4 @@
 | :- | :- | :- |
 | id | integer | not null, primary key |
 | user_id | integer | not null, foreign key (references `users`) |
-| article_url | integer | not null |
+| article_url | string(500) | not null |
