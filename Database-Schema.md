@@ -5,7 +5,6 @@
   - [`feeds`](#feeds)
   - [`feeds_sources`](#feeds_sources)
   - [`sources`](#sources)
-  - [`read_articles`](#read_articles)
 
 ## Visual Database Schema
 [DrawSQL](https://drawsql.app/a-a-7/diagrams/readly)
