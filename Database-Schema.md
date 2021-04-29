@@ -46,10 +46,3 @@
 | source_url | varchar(500) | not null |
 | alt_name | varchar(100) | not null |
 <br/>
-
-### `read_articles`
-| column name | data type | details |
-| :- | :- | :- |
-| id | integer | not null, primary key |
-| user_id | integer | not null, foreign key (references `users`) |
-| article_url | string(500) | not null |
