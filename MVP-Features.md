@@ -2,7 +2,7 @@
 - [Authentication](#authentication)
 - [Feeds](#feeds)
 - [Sources](#sources)
-- [Source Views](#source views)
+- [Source Views](#source-views)
 
 ## Authentication
 - Users can sign up, log in, and log out
