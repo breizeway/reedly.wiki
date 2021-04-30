@@ -2,14 +2,13 @@
 - [Authentication](#authentication)
 - [Feeds](#feeds)
 - [Sources](#sources)
-- [Articles](#articles)
-- [Reads](#reads)
+- [Source Views](#source views)
 
 ## Authentication
 - Users can sign up, log in, and log out
 - Users can use a demo log in to try the site
 - Users can't use certain features without logging in
-- Logged in users are directed to their feed
+- Logged in users are directed to the today view by default
 - Logged out users are directed to the login page
 
 ## Feeds
@@ -17,7 +16,7 @@
 - All *Feeds* functionality is limited to logged in users. Logged in users may:
   - add new feeds
   - view their list of feeds
-  - view list of sources within each feed
+  - view la ist of sources within each feed
   - delete feeds
 
 ## Sources
@@ -31,10 +30,9 @@
 *Articles are stories or other text from a single source*
 - All *Articles* functionality is limited to logged in users. Logged in users may:
   - view articles
-  - change view options
 
-## Reads
-*"Reads" includes the ability to mark articles as read and viwing recently read articles*
-- All *Reads* functionality is limited to logged in users. Logged in users may:
-  - mark articles as read or unread
-  - view recently read articles in thier own view
+## Source Views
+*Source Views are custom groupings of sources and views*
+- All *Source Views* are limited to logged in users. Logged in users may:
+  - view source views like "Today" or "All"
+- 
