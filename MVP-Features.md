@@ -35,4 +35,3 @@
 *Source Views are custom groupings of sources and views*
 - All *Source Views* are limited to logged in users. Logged in users may:
   - view source views like "Today" or "All"
-- 
