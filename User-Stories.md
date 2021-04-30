@@ -61,7 +61,7 @@ As a logged in user, I want to log out via an easy-to-find log out button on the
 ### Create Feeds
 As a user, I want to be able to create new feeds.
 - When I'm on the / page:
-  - So that I can seggregate sources and tailor my news to what I like
+  - So that I can segregate sources and tailor my news to what I like
 
 ### View Feeds
 As a user, I want to be able to view all my feeds.
