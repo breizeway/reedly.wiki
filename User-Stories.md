@@ -53,15 +53,16 @@ As a logged in user, I want to log out via an easy-to-find log out button on the
 
 `All user stories after this point assume that the user is logged in.`
 
-`No fuctionality is offered to logged out users.`
+`No functionality is offered to logged out users.`
 
 ---
 
 ## Feeds
 ### Create Feeds
-As a user, I want to be able to create new feeds.
-- When I'm on the `/` page:
-  - So that I can seggregate sources and tailor my news to what I like
+I want to...
+- create new feeds.
+So that... 
+- I can segregate sources and tailor my news to what I like
 
 ### View Feeds
 As a user, I want to be able to view all my feeds.
@@ -77,7 +78,7 @@ As a user, I want to be able to view all my feeds.
 As a user, I want to be able to update or delete my feeds, so that I can change the news I view
 - When I'm on the `/` page and I choose the edit option on a feed.
   - Then I want to be able to edit and remove my feeds
-    - So I can better currate my feeds to match my interests
+    - So I can better curate my feeds to match my interests
 
 ## Sources
 ### Add/Follow Sources
@@ -101,7 +102,7 @@ As a user, I want to be able to unfollow sources.
     - So that I will not see content from that source in the future
 
 ## Articles
-### View Artices
+### View Articles
 As a user, I want to be able to view articles
 - When I'm on the `feeds/:id/:articleId` page:
   - I can view a specific article
@@ -112,16 +113,3 @@ As a user, I want to be able to change the way the text in an article is present
 - When I'm on the `feeds/:id/:articleId` page:
   - I can modify the layout of the article presented to me
     - So that I can arrange things according to my preferences or accessibility needs
-
-## Reads
-### Mark articles as "read"
-As a user, I want to be able to mark articles as read.
-- When I'm on the `/feed/:id` page:
-  - I want to mark articles as read or unread
-    - So I can see at a glance which articles are new to me
-
-### View read articles
-As a user, I want to be able to view read articles.
-- When I'm on the `/read` page:
-  - I want to select Read articles
-    - So I can review past articles or change Read to Unread in the case of an error on my part marking as read
