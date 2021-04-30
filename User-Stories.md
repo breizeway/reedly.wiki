@@ -59,10 +59,10 @@ As a logged in user, I want to log out via an easy-to-find log out button on the
 
 ## Feeds
 ### Create Feeds
-I want to...
-- create new feeds.
-So that... 
-- I can segregate sources and tailor my news to what I like
+- I want to...
+  - create new feeds.
+- So that... 
+  - I can segregate sources and tailor my news to what I like
 
 ### View Feeds
 As a user, I want to be able to view all my feeds.
