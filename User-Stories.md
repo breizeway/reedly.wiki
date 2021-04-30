@@ -14,9 +14,6 @@
 - [Articles](#articles)
   - [View Artices](#view-artices)
   - [Change Viewing/Reading Options](#change-viewingreading-options)
-- [Reads](#reads)
-  - [Mark articles as "read"](#mark-articles-as-read)
-  - [View read articles](#view-read-articles)
 
 ## Sign Up
 As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
@@ -106,9 +103,3 @@ As a user, I want to be able to view articles
 - When I'm on the `feeds/:id/:articleId` page:
   - I can view a specific article
     - So that I may learn something new or be entertained by the content
-
-### Change Viewing/Reading Options
-As a user, I want to be able to change the way the text in an article is presented to me
-- When I'm on the `feeds/:id/:articleId` page:
-  - I can modify the layout of the article presented to me
-    - So that I can arrange things according to my preferences or accessibility needs
